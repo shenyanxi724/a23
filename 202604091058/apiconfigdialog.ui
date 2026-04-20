@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ApiConfigDialog</class>
+ <widget class="QDialog" name="ApiConfigDialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>520</width>
+    <height>400</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>480</width>
+    <height>360</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>API 配置</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QDialog {
+    background-color: #f3f1f8;
+}
+
+QLabel#labelTitle {
+    color: #3d4451;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+QLabel#labelSubtitle {
+    color: #64748b;
+    font-size: 12px;
+}
+
+QGroupBox#groupConfig {
+    background-color: #ffffff;
+    border: 1px solid rgba(160, 170, 200, 0.45);
+    border-radius: 14px;
+    margin-top: 16px;
+    padding: 18px 16px 16px 16px;
+    font-weight: 600;
+    color: #3d4451;
+}
+
+QGroupBox#groupConfig::title {
+    subcontrol-origin: margin;
+    left: 14px;
+    padding: 0 8px;
+    color: #4f46e5;
+    font-size: 13px;
+}
+
+QLabel {
+    color: #475569;
+    font-size: 13px;
+}
+
+QLineEdit {
+    border: 1px solid rgba(160, 170, 200, 0.65);
+    border-radius: 8px;
+    padding: 9px 11px;
+    background-color: #ffffff;
+    font-size: 13px;
+    selection-background-color: #c7d2fe;
+}
+
+QLineEdit:focus {
+    border: 1px solid #818cf8;
+    outline: none;
+}
+
+QLabel#labelTip {
+    color: #64748b;
+    font-size: 12px;
+    font-style: italic;
+    padding: 8px 10px;
+    background-color: rgba(126, 184, 212, 0.12);
+    border-radius: 10px;
+    border: 1px solid rgba(160, 170, 200, 0.35);
+}
+
+QPushButton#btnTest {
+    color: #4338ca;
+    font-weight: 600;
+    font-size: 13px;
+    padding: 9px 18px;
+    min-width: 100px;
+    border-radius: 9px;
+    border: 1px solid rgba(99, 102, 241, 0.45);
+    background-color: #ffffff;
+}
+
+QPushButton#btnTest:hover {
+    background-color: #eef2ff;
+    border-color: #6366f1;
+}
+
+QPushButton#btnTest:pressed {
+    background-color: #e0e7ff;
+}
+
+QPushButton#btnCancel {
+    color: #475569;
+    font-weight: 600;
+    font-size: 13px;
+    padding: 9px 18px;
+    min-width: 88px;
+    border-radius: 9px;
+    border: 1px solid rgba(148, 163, 184, 0.55);
+    background-color: #ffffff;
+}
+
+QPushButton#btnCancel:hover {
+    background-color: #f8fafc;
+    border-color: #94a3b8;
+}
+
+QPushButton#btnSave {
+    color: #3d4451;
+    font-weight: 600;
+    font-size: 13px;
+    padding: 10px 22px;
+    min-width: 96px;
+    border: 1px solid rgba(126, 184, 212, 0.5);
+    border-radius: 14px;
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #e8f6fa, stop:0.5 #f0eef8, stop:1 #faf8ff);
+}
+
+QPushButton#btnSave:hover {
+    color: #2d3748;
+    border: 1px solid rgba(126, 184, 212, 0.75);
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #dff2f8, stop:0.5 #ebe8f5, stop:1 #ffffff);
+}
+
+QPushButton#btnSave:pressed {
+    border: 1px solid rgba(126, 184, 212, 0.55);
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #d4eaf3, stop:0.5 #e2def5, stop:1 #f3f0fb);
+}</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <property name="spacing">
+    <number>12</number>
+   </property>
+   <property name="leftMargin">
+    <number>24</number>
+   </property>
+   <property name="topMargin">
+    <number>22</number>
+   </property>
+   <property name="rightMargin">
+    <number>24</number>
+   </property>
+   <property name="bottomMargin">
+    <number>20</number>
+   </property>
+   <item>
+    <widget class="QLabel" name="labelTitle">
+     <property name="text">
+      <string>API 配置</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="labelSubtitle">
+     <property name="text">
+      <string>千问兼容接口 · 密钥仅保存在本机</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QGroupBox" name="groupConfig">
+     <property name="title">
+      <string>连接参数</string>
+     </property>
+     <layout class="QFormLayout" name="formLayout">
+      <property name="horizontalSpacing">
+       <number>14</number>
+      </property>
+      <property name="verticalSpacing">
+       <number>12</number>
+      </property>
+      <property name="labelAlignment">
+       <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+      </property>
+      <property name="fieldGrowthPolicy">
+       <enum>QFormLayout::AllNonFixedFieldsGrow</enum>
+      </property>
+      <item row="0" column="0">
+       <widget class="QLabel" name="labelApiKey">
+        <property name="text">
+         <string>API Key</string>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="1">
+       <widget class="QLineEdit" name="lineApiKey">
+        <property name="echoMode">
+         <enum>QLineEdit::Password</enum>
+        </property>
+        <property name="placeholderText">
+         <string>从阿里云 DashScope 控制台获取</string>
+        </property>
+       </widget>
+      </item>
+      <item row="1" column="0">
+       <widget class="QLabel" name="labelModel">
+        <property name="text">
+         <string>模型</string>
+        </property>
+       </widget>
+      </item>
+      <item row="1" column="1">
+       <widget class="QLineEdit" name="lineModel">
+        <property name="placeholderText">
+         <string>例如 qwen-turbo</string>
+        </property>
+       </widget>
+      </item>
+      <item row="2" column="0">
+       <widget class="QLabel" name="labelBaseUrl">
+        <property name="text">
+         <string>API 地址</string>
+        </property>
+       </widget>
+      </item>
+      <item row="2" column="1">
+       <widget class="QLineEdit" name="lineBaseUrl">
+        <property name="placeholderText">
+         <string>兼容 OpenAI 的 Base URL</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="labelTip">
+     <property name="text">
+      <string>提示：API Key 可在阿里云 DashScope 控制台创建与管理。</string>
+     </property>
+     <property name="wordWrap">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <spacer name="verticalSpacer">
+     <property name="orientation">
+      <enum>Qt::Vertical</enum>
+     </property>
+     <property name="sizeHint" stdset="0">
+      <size>
+       <width>20</width>
+       <height>6</height>
+      </size>
+     </property>
+    </spacer>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="buttonLayout">
+     <item>
+      <widget class="QPushButton" name="btnTest">
+       <property name="text">
+        <string>测试连接</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <spacer name="horizontalSpacer">
+       <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+       </property>
+      </spacer>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btnCancel">
+       <property name="text">
+        <string>取消</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btnSave">
+       <property name="text">
+        <string>保存</string>
+       </property>
+       <property name="default">
+        <bool>true</bool>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

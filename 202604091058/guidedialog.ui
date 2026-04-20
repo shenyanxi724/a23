@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>GuideDialog</class>
+ <widget class="QDialog" name="GuideDialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>620</width>
+    <height>520</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>520</width>
+    <height>460</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>使用指引</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QDialog {
+    background-color: #f3f1f8;
+}
+
+QLabel#labelTitle {
+    color: #3d4451;
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+QLabel#labelLead {
+    color: #64748b;
+    font-size: 13px;
+}
+
+QFrame#frameSteps {
+    background-color: #ffffff;
+    border: 1px solid rgba(160, 170, 200, 0.4);
+    border-radius: 14px;
+}
+
+QLabel#labelTip {
+    color: #64748b;
+    font-size: 12px;
+    font-style: italic;
+    padding: 10px 12px;
+    background-color: rgba(126, 184, 212, 0.12);
+    border-radius: 10px;
+    border: 1px solid rgba(160, 170, 200, 0.35);
+}
+
+QCheckBox {
+    color: #64748b;
+    font-size: 13px;
+    spacing: 8px;
+}
+
+QCheckBox::indicator {
+    width: 18px;
+    height: 18px;
+    border-radius: 5px;
+    border: 1px solid rgba(120, 130, 160, 0.45);
+    background: #ffffff;
+}
+
+QCheckBox::indicator:checked {
+    background-color: #6366f1;
+    border: 1px solid #4f46e5;
+}
+
+QPushButton#btnClose {
+    color: #3d4451;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 11px 28px;
+    min-width: 120px;
+    border: 1px solid rgba(126, 184, 212, 0.5);
+    border-radius: 14px;
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #e8f6fa, stop:0.5 #f0eef8, stop:1 #faf8ff);
+}
+
+QPushButton#btnClose:hover {
+    color: #2d3748;
+    border: 1px solid rgba(126, 184, 212, 0.75);
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #dff2f8, stop:0.5 #ebe8f5, stop:1 #ffffff);
+}
+
+QPushButton#btnClose:pressed {
+    border: 1px solid rgba(126, 184, 212, 0.55);
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #d4eaf3, stop:0.5 #e2def5, stop:1 #f3f0fb);
+}</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <property name="spacing">
+    <number>16</number>
+   </property>
+   <property name="leftMargin">
+    <number>28</number>
+   </property>
+   <property name="topMargin">
+    <number>24</number>
+   </property>
+   <property name="rightMargin">
+    <number>28</number>
+   </property>
+   <property name="bottomMargin">
+    <number>22</number>
+   </property>
+   <item>
+    <widget class="QLabel" name="labelTitle">
+     <property name="text">
+      <string>使用指引</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="labelLead">
+     <property name="text">
+      <string>按下面四步即可开始使用 A23 文档智能处理</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QFrame" name="frameSteps">
+     <property name="frameShape">
+      <enum>QFrame::NoFrame</enum>
+     </property>
+     <property name="frameShadow">
+      <enum>QFrame::Plain</enum>
+     </property>
+     <layout class="QVBoxLayout" name="verticalLayoutSteps">
+      <property name="spacing">
+       <number>14</number>
+      </property>
+      <property name="leftMargin">
+       <number>18</number>
+      </property>
+      <property name="topMargin">
+       <number>18</number>
+      </property>
+      <property name="rightMargin">
+       <number>18</number>
+      </property>
+      <property name="bottomMargin">
+       <number>18</number>
+      </property>
+      <item>
+       <widget class="QLabel" name="labelStep1">
+        <property name="text">
+         <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p style="margin:0;"&gt;&lt;span style="display:inline-block; min-width:22px; padding:2px 8px; border-radius:8px; background:#eef2ff; color:#4f46e5; font-weight:600; font-size:12px;"&gt;1&lt;/span&gt; &lt;span style="font-weight:600; color:#3d4451; font-size:14px;"&gt;配置 API&lt;/span&gt;&lt;/p&gt;&lt;p style="margin:6px 0 0 0; padding-left:2px; color:#52525b; font-size:13px; line-height:1.55;"&gt;首次使用请在菜单栏选择「设置 → API 配置」，填入千问（DashScope）API Key 与接口地址。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+        </property>
+        <property name="wordWrap">
+         <bool>true</bool>
+        </property>
+        <property name="textInteractionFlags">
+         <set>Qt::TextSelectableByMouse</set>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="labelStep2">
+        <property name="text">
+         <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p style="margin:0;"&gt;&lt;span style="display:inline-block; min-width:22px; padding:2px 8px; border-radius:8px; background:#eef2ff; color:#4f46e5; font-weight:600; font-size:12px;"&gt;2&lt;/span&gt; &lt;span style="font-weight:600; color:#3d4451; font-size:14px;"&gt;选择文档&lt;/span&gt;&lt;/p&gt;&lt;p style="margin:6px 0 0 0; padding-left:2px; color:#52525b; font-size:13px; line-height:1.55;"&gt;在工作台选择或上传需要处理的文件，支持 txt、Markdown、Word、Excel 等常见格式。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+        </property>
+        <property name="wordWrap">
+         <bool>true</bool>
+        </property>
+        <property name="textInteractionFlags">
+         <set>Qt::TextSelectableByMouse</set>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="labelStep3">
+        <property name="text">
+         <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p style="margin:0;"&gt;&lt;span style="display:inline-block; min-width:22px; padding:2px 8px; border-radius:8px; background:#eef2ff; color:#4f46e5; font-weight:600; font-size:12px;"&gt;3&lt;/span&gt; &lt;span style="font-weight:600; color:#3d4451; font-size:14px;"&gt;智能分析&lt;/span&gt;&lt;/p&gt;&lt;p style="margin:6px 0 0 0; padding-left:2px; color:#52525b; font-size:13px; line-height:1.55;"&gt;使用「智能分析」或自然语言指令，系统将识别文档类型并提取关键信息。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+        </property>
+        <property name="wordWrap">
+         <bool>true</bool>
+        </property>
+        <property name="textInteractionFlags">
+         <set>Qt::TextSelectableByMouse</set>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="labelStep4">
+        <property name="text">
+         <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p style="margin:0;"&gt;&lt;span style="display:inline-block; min-width:22px; padding:2px 8px; border-radius:8px; background:#eef2ff; color:#4f46e5; font-weight:600; font-size:12px;"&gt;4&lt;/span&gt; &lt;span style="font-weight:600; color:#3d4451; font-size:14px;"&gt;填写表格&lt;/span&gt;&lt;/p&gt;&lt;p style="margin:6px 0 0 0; padding-left:2px; color:#52525b; font-size:13px; line-height:1.55;"&gt;需要落表时，选择模板并填写表格，可将提取结果写入 Excel 等格式。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+        </property>
+        <property name="wordWrap">
+         <bool>true</bool>
+        </property>
+        <property name="textInteractionFlags">
+         <set>Qt::TextSelectableByMouse</set>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="labelTip">
+     <property name="text">
+      <string>提示：也可直接输入自然语言，例如「提取合同中的甲方与金额」，系统会解析意图并执行。</string>
+     </property>
+     <property name="wordWrap">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <spacer name="verticalSpacer">
+     <property name="orientation">
+      <enum>Qt::Vertical</enum>
+     </property>
+     <property name="sizeHint" stdset="0">
+      <size>
+       <width>20</width>
+       <height>4</height>
+      </size>
+     </property>
+    </spacer>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="bottomLayout">
+     <item>
+      <widget class="QCheckBox" name="checkDontShow">
+       <property name="text">
+        <string>下次不再显示</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <spacer name="horizontalSpacer">
+       <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+       </property>
+      </spacer>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btnClose">
+       <property name="text">
+        <string>我知道了</string>
+       </property>
+       <property name="default">
+        <bool>true</bool>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
